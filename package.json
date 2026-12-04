@@ -54,7 +54,7 @@
     },
     "optionalDependencies": {
         "@laravel/multiplex": "^0.4.1",
-        "@rollup/rollup-linux-x64-gnu": "4.68.7",
+        "@rollup/rollup-linux-x64-gnu": "4.69.0",
         "@rollup/rollup-win32-x64-msvc": "4.68.7",
         "@tailwindcss/oxide-linux-x64-gnu": "^4.0.1",
         "@tailwindcss/oxide-win32-x64-msvc": "^4.0.1",
