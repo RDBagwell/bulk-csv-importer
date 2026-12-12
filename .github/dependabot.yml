@@ -35,3 +35,8 @@ updates:
       # Keep the Node type definitions on the Node major CI runs (22).
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
+      # vite-plus requires an exact @voidzero-dev/vite-plus-core, which the
+      # "vite" npm: alias and override in package.json pin. Dependabot can't
+      # update that alias, so its vite-plus PRs always fail the build. Bump
+      # vite-plus by hand, together with both alias entries.
+      - dependency-name: "vite-plus"
